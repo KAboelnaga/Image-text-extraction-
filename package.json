@@ -1,0 +1,16 @@
+{
+  "name": "ai-image-text-chat",
+  "version": "1.0.0",
+  "description": "A chat app that uses AI to read and respond to text in images",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 3000 -o",
+    "dev": "npx http-server . -p 3000 -o -c-1"
+  },
+  "keywords": ["ai", "chat", "image", "text", "vision"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
