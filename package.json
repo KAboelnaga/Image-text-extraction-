@@ -5,12 +5,16 @@
   "main": "index.html",
   "scripts": {
     "start": "npx http-server . -p 3000 -o",
-    "dev": "npx http-server . -p 3000 -o -c-1"
+    "dev": "npx http-server . -p 3000 -o -c-1",
+    "generate": "node cli.js"
   },
   "keywords": ["ai", "chat", "image", "text", "vision"],
   "author": "",
   "license": "MIT",
   "devDependencies": {
     "http-server": "^14.1.1"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
   }
 }

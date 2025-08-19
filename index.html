@@ -11,7 +11,7 @@
     <div class="container">
         <header class="header">
             <h1>AI Image Text Chat</h1>
-            <p>Upload an image with text and let AI respond to it - Powered by Google Gemini (FREE!)</p>
+            			<p>Upload an image with text, chat, or generate images — choose Gemini or OpenAI.</p>
         </header>
 
         <div class="chat-container">
@@ -36,10 +36,21 @@
                     </button>
                 </div>
 
-                <div class="status-section">
-                    <div id="apiStatus" class="api-status">
-                        <span class="status-indicator" id="statusIndicator">⚠️</span>
-                        <span id="statusText">Checking API configuration...</span>
+                <div class="upload-section" style="display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: center; margin-top: 10px;">
+                    <input type="text" id="promptInput" placeholder="Type a prompt to generate an image..." style="padding: 12px 16px; border-radius: 12px; border: 1px solid #e1e5e9;">
+                    <button id="generateBtn" class="upload-btn">Generate Image</button>
+                </div>
+
+                <div class="upload-section" style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: center; margin-top: 10px;">
+                    <select id="providerSelect" style="padding: 12px 16px; border-radius: 12px; border: 1px solid #e1e5e9;">
+                        <option value="gemini">Gemini</option>
+                        <option value="openai">OpenAI</option>
+                    </select>
+                    <div class="status-section">
+                        <div id="apiStatus" class="api-status">
+                            <span class="status-indicator" id="statusIndicator">⚠️</span>
+                            <span id="statusText">Checking API configuration...</span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -47,7 +58,7 @@
 
         <div class="loading" id="loading" style="display: none;">
             <div class="spinner"></div>
-            <p>Processing image...</p>
+            <p>Processing...</p>
         </div>
     </div>
 
